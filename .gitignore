@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+
+# Logs (runtime/temp output logs - not part of source)
+cmd_docker_output.log
+cmd_test_output.log
+cmd_test_output2.log
+cmd_wsl_load.log
+docker_output.log
+load_test_js_output.log
+test.log
+jest_output.txt
+
+# Temp test artifacts
+enterprise_req.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
